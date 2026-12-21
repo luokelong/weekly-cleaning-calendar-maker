@@ -1,0 +1,8 @@
+{
+  "name": "Weekly Cleaning Calendar Maker",
+  "description": "Customize layouts, daily chores, habits, notes & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
